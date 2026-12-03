@@ -1,0 +1,23 @@
+Sara Khan (DEMO SAMPLE)
+sara.khan.demo@example.com | +92 301 9998887 | linkedin.com/in/sara-khan-demo
+
+Summary
+Cybersecurity enthusiast and final-year student who practises ethical hacking labs.
+
+Education
+BS Information Technology, Demo University, 2021 - 2025
+
+Skills
+Networking, Linux, Kali Linux, Wireshark, Nmap, Python, Bash, Security Fundamentals, Cryptography
+Communication, Teamwork
+
+Projects
+Home Lab Port Scanner
+- Wrote a Python script that scans open ports on lab machines.
+
+Packet Analysis Lab
+- Captured and analysed traffic with Wireshark to detect suspicious DNS activity.
+
+Certifications
+Cisco Networking Essentials
+TryHackMe Pre-Security Path

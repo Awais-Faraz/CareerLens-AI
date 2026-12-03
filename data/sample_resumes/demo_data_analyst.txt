@@ -1,0 +1,30 @@
+Bilal Raza (DEMO SAMPLE)
+bilal.raza.demo@example.com | +92 321 7654321 | linkedin.com/in/bilal-raza-demo
+
+Professional Summary
+Detail-oriented analyst with 1.5 years of experience turning business data into dashboards and decisions.
+
+Experience
+Junior Data Analyst, Demo Retail Co., Jan 2023 - Present
+- Built Power BI dashboards used by 15 managers to track weekly sales.
+- Wrote SQL queries on MySQL to clean and join sales tables, reducing reporting time by 40%.
+- Automated monthly Excel reports with Python and Pandas.
+Data Analysis Intern, Demo Analytics Ltd., Jun 2022 - Aug 2022
+- Performed exploratory data analysis on 50,000 customer records.
+
+Education
+BS Computer Science, Demo University, 2019 - 2023
+
+Technical Skills
+SQL, MySQL, Excel, Power BI, Tableau, Python, Pandas, Matplotlib, Data Visualization, Statistics, Data Cleaning
+Soft skills: Communication, Presentation, Attention to Detail
+
+Projects
+Retail Sales Dashboard
+- Designed an interactive Power BI dashboard with KPIs for revenue and returns.
+
+Customer Segmentation
+- Applied k-means in Python to group 5,000 customers and presented findings to stakeholders.
+
+Certifications
+Google Data Analytics Certificate

@@ -1,0 +1,32 @@
+Ayesha Malik (DEMO SAMPLE)
+ayesha.malik.demo@example.com | +92 300 1234567 | linkedin.com/in/ayesha-malik-demo | github.com/ayesha-demo
+
+Summary
+Third-semester BS Artificial Intelligence student interested in machine learning and data-driven products. Fast learner who enjoys turning datasets into working models.
+
+Education
+BS Artificial Intelligence, Demo University of Technology, 2023 - 2027 (Expected)
+CGPA: 3.62/4.00
+Intermediate (FSc Pre-Engineering), Demo Public College, 2021 - 2023
+
+Skills
+Programming: Python, C++, SQL
+Data & ML: Pandas, NumPy, Matplotlib, Scikit-learn, Machine Learning, Jupyter
+Tools: Git, GitHub, Linux
+Soft skills: Communication, Teamwork, Problem Solving
+
+Projects
+Student Performance Predictor
+- Built a regression model with scikit-learn to predict exam scores for 1,200 students, reaching 87% accuracy.
+- Cleaned data with Pandas and visualized feature importance with Matplotlib.
+
+Spam SMS Classifier
+- Implemented a text classifier using TF-IDF and Naive Bayes in Python.
+- Evaluated with precision and recall and documented results on GitHub.
+
+Certifications
+Machine Learning Specialization, Coursera
+Python for Everybody, Coursera
+
+Achievements
+Member of the university AI society; organised 2 workshops for 40+ students.

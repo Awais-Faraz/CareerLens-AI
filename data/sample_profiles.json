@@ -1,0 +1,34 @@
+[
+  {
+    "name": "Ayesha Malik (demo)",
+    "resume_file": "demo_ai_student.txt",
+    "target_career": "AI Engineer",
+    "level": "Beginner",
+    "weekly_hours": 10,
+    "description": "3rd-semester AI student with Python and ML basics"
+  },
+  {
+    "name": "Bilal Raza (demo)",
+    "resume_file": "demo_data_analyst.txt",
+    "target_career": "Data Analyst",
+    "level": "Intermediate",
+    "weekly_hours": 8,
+    "description": "Junior analyst working with SQL and Power BI"
+  },
+  {
+    "name": "Hamza Iqbal (demo)",
+    "resume_file": "demo_web_developer.txt",
+    "target_career": "Web Developer",
+    "level": "Intermediate",
+    "weekly_hours": 12,
+    "description": "Junior full-stack web developer"
+  },
+  {
+    "name": "Sara Khan (demo)",
+    "resume_file": "demo_cyber_beginner.txt",
+    "target_career": "Cybersecurity Analyst",
+    "level": "Beginner",
+    "weekly_hours": 10,
+    "description": "Cybersecurity student with home-lab experience"
+  }
+]

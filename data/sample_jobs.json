@@ -1,0 +1,244 @@
+[
+  {
+    "category": "Artificial Intelligence Engineer",
+    "title": "AI Engineer",
+    "company": "Nova Labs (Sample)",
+    "description": "We are looking for an AI Engineer to design, train and deploy machine learning and deep learning models.\n\nRequirements\n- Strong Python programming with Pandas and NumPy\n- Solid understanding of machine learning and deep learning concepts\n- Experience with PyTorch or TensorFlow and Scikit-learn\n- Knowledge of NLP or computer vision\n- Git and REST APIs for shipping models as services\n- Good problem solving and communication skills\n\nPreferred\n- Experience with LLMs, Hugging Face and RAG pipelines\n- Docker and FastAPI\n- Familiarity with MLOps practices",
+    "required_skills": [
+      "Python",
+      "Pandas",
+      "NumPy",
+      "Machine Learning",
+      "Deep Learning",
+      "PyTorch",
+      "Scikit-learn",
+      "NLP",
+      "Git",
+      "REST APIs"
+    ],
+    "optional_skills": [
+      "LLMs",
+      "Hugging Face",
+      "RAG",
+      "Docker",
+      "FastAPI",
+      "MLOps"
+    ],
+    "experience_req": "0-2 years",
+    "education_req": "Bachelor's in Computer Science, AI or related field"
+  },
+  {
+    "category": "Machine Learning Engineer",
+    "title": "Machine Learning Engineer",
+    "company": "Vertex Analytics (Sample)",
+    "description": "Join our team to build production machine learning systems that power recommendations and forecasting.\n\nRequirements\n- Python, Pandas, NumPy and Scikit-learn\n- Strong statistics and model evaluation skills including cross-validation\n- Feature engineering and data cleaning\n- SQL for data extraction\n- Git and unit testing\n- Experience deploying models with Docker\n\nNice to have\n- XGBoost, Time Series forecasting\n- MLOps tools such as MLflow\n- AWS or GCP",
+    "required_skills": [
+      "Python",
+      "Pandas",
+      "NumPy",
+      "Scikit-learn",
+      "Statistics",
+      "Model Evaluation",
+      "Feature Engineering",
+      "SQL",
+      "Git",
+      "Docker"
+    ],
+    "optional_skills": [
+      "XGBoost",
+      "Time Series",
+      "MLOps",
+      "AWS",
+      "GCP"
+    ],
+    "experience_req": "1-3 years",
+    "education_req": "Bachelor's in a quantitative field"
+  },
+  {
+    "category": "Data Scientist",
+    "title": "Data Scientist",
+    "company": "Insight Works (Sample)",
+    "description": "We need a Data Scientist to turn messy data into insights and predictive models.\n\nRequirements\n- Python or R with Pandas, NumPy and Matplotlib\n- Statistics, hypothesis testing and A/B testing\n- Machine learning with Scikit-learn\n- SQL and exploratory data analysis\n- Data visualization and storytelling for stakeholders\n- Strong communication skills\n\nPreferred\n- Experience with Power BI or Tableau\n- Apache Spark or Big Data tools\n- Time series analysis",
+    "required_skills": [
+      "Python",
+      "Pandas",
+      "NumPy",
+      "Matplotlib",
+      "Statistics",
+      "A/B Testing",
+      "Machine Learning",
+      "Scikit-learn",
+      "SQL",
+      "EDA",
+      "Data Visualization",
+      "Communication"
+    ],
+    "optional_skills": [
+      "Power BI",
+      "Tableau",
+      "Apache Spark",
+      "Big Data",
+      "Time Series"
+    ],
+    "experience_req": "1-3 years",
+    "education_req": "Bachelor's in Statistics, CS or related field"
+  },
+  {
+    "category": "Data Analyst",
+    "title": "Data Analyst",
+    "company": "BrightMetrics (Sample)",
+    "description": "As a Data Analyst you will answer business questions with data and present clear dashboards.\n\nRequirements\n- Advanced Excel including pivot tables\n- SQL for querying relational databases\n- Power BI or Tableau dashboards\n- Data cleaning and data analysis with Python and Pandas\n- Statistics fundamentals\n- Excellent communication and attention to detail\n\nNice to have\n- Experience with ETL pipelines\n- Basic machine learning knowledge",
+    "required_skills": [
+      "Excel",
+      "SQL",
+      "Power BI",
+      "Data Cleaning",
+      "Python",
+      "Pandas",
+      "Statistics",
+      "Communication",
+      "Attention to Detail"
+    ],
+    "optional_skills": [
+      "Tableau",
+      "ETL",
+      "Machine Learning"
+    ],
+    "experience_req": "0-2 years",
+    "education_req": "Bachelor's degree"
+  },
+  {
+    "category": "Python Developer",
+    "title": "Python Developer",
+    "company": "CodeBridge (Sample)",
+    "description": "We are hiring a Python Developer to build and maintain backend services and internal tools.\n\nRequirements\n- Strong Python and object-oriented programming\n- Flask or Django, and REST API development\n- SQL databases such as PostgreSQL or MySQL\n- Git and unit testing with pytest\n- Linux command line\n- Problem solving and teamwork\n\nPreferred\n- Docker and CI/CD\n- FastAPI\n- Cloud experience (AWS)",
+    "required_skills": [
+      "Python",
+      "OOP",
+      "Flask",
+      "Django",
+      "REST APIs",
+      "SQL",
+      "Git",
+      "Testing",
+      "Linux"
+    ],
+    "optional_skills": [
+      "Docker",
+      "CI/CD",
+      "FastAPI",
+      "AWS"
+    ],
+    "experience_req": "1-2 years",
+    "education_req": "Bachelor's in Computer Science or related field"
+  },
+  {
+    "category": "Software Engineer",
+    "title": "Software Engineer",
+    "company": "Helix Systems (Sample)",
+    "description": "Software Engineers at Helix design, build and ship reliable software in an agile team.\n\nRequirements\n- Strong data structures and algorithms\n- Object-oriented programming in Java, C++ or Python\n- SQL and database design\n- Git, testing and CI/CD\n- Understanding of system design basics and REST APIs\n- Agile experience, teamwork and communication\n\nPreferred\n- Docker, Kubernetes\n- Cloud platforms such as AWS or Azure\n- Microservices",
+    "required_skills": [
+      "Data Structures & Algorithms",
+      "OOP",
+      "Java",
+      "SQL",
+      "Database Design",
+      "Git",
+      "Testing",
+      "CI/CD",
+      "System Design",
+      "REST APIs",
+      "Agile",
+      "Teamwork"
+    ],
+    "optional_skills": [
+      "Docker",
+      "Kubernetes",
+      "AWS",
+      "Azure",
+      "Microservices"
+    ],
+    "experience_req": "0-2 years",
+    "education_req": "Bachelor's in Computer Science or Software Engineering"
+  },
+  {
+    "category": "Backend Developer",
+    "title": "Backend Developer",
+    "company": "Stackline (Sample)",
+    "description": "Stackline is looking for a Backend Developer to build secure, scalable APIs.\n\nRequirements\n- Python, Node.js or Java backend experience\n- REST APIs and authentication (JWT, OAuth)\n- PostgreSQL or MySQL, plus database design\n- Docker and Git\n- Testing and CI/CD\n- Linux fundamentals\n\nPreferred\n- Redis, MongoDB\n- Microservices and message queues\n- AWS",
+    "required_skills": [
+      "REST APIs",
+      "Authentication",
+      "SQL",
+      "PostgreSQL",
+      "Database Design",
+      "Docker",
+      "Git",
+      "Testing",
+      "CI/CD",
+      "Linux"
+    ],
+    "optional_skills": [
+      "Redis",
+      "MongoDB",
+      "Microservices",
+      "AWS"
+    ],
+    "experience_req": "1-3 years",
+    "education_req": "Bachelor's in Computer Science or related field"
+  },
+  {
+    "category": "Web Developer",
+    "title": "Web Developer",
+    "company": "PixelForge (Sample)",
+    "description": "We are hiring a Web Developer to create fast, accessible and responsive websites.\n\nRequirements\n- HTML, CSS and JavaScript\n- React and responsive design\n- Node.js and Express.js basics\n- REST APIs integration\n- Git and GitHub\n- Attention to detail and communication\n\nPreferred\n- TypeScript, Next.js\n- Tailwind CSS\n- MongoDB",
+    "required_skills": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "React",
+      "Responsive Design",
+      "Node.js",
+      "Express.js",
+      "REST APIs",
+      "Git",
+      "GitHub"
+    ],
+    "optional_skills": [
+      "TypeScript",
+      "Next.js",
+      "Tailwind CSS",
+      "MongoDB"
+    ],
+    "experience_req": "0-2 years",
+    "education_req": "Bachelor's or equivalent practical experience"
+  },
+  {
+    "category": "Cybersecurity Analyst",
+    "title": "Cybersecurity Analyst",
+    "company": "ShieldOps (Sample)",
+    "description": "ShieldOps needs a Cybersecurity Analyst to monitor, detect and respond to security threats.\n\nRequirements\n- Solid networking knowledge including TCP/IP and DNS\n- Security fundamentals and network security\n- Experience with SIEM tools such as Splunk\n- Vulnerability assessment and incident response\n- Linux and Wireshark\n- Strong communication and problem solving\n\nPreferred\n- Penetration testing with Kali Linux, Nmap and Metasploit\n- Python or Bash scripting\n- Risk assessment and compliance knowledge",
+    "required_skills": [
+      "Networking",
+      "Security Fundamentals",
+      "Network Security",
+      "SIEM",
+      "Vulnerability Assessment",
+      "Incident Response",
+      "Linux",
+      "Wireshark",
+      "Communication"
+    ],
+    "optional_skills": [
+      "Penetration Testing",
+      "Kali Linux",
+      "Nmap",
+      "Metasploit",
+      "Python",
+      "Bash",
+      "Risk Assessment"
+    ],
+    "experience_req": "0-2 years",
+    "education_req": "Bachelor's in Cybersecurity, IT or related field"
+  }
+]

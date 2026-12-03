@@ -1,0 +1,26 @@
+Hamza Iqbal (DEMO SAMPLE)
+hamza.iqbal.demo@example.com | +92 333 1112223 | github.com/hamza-demo
+
+Objective
+Junior web developer looking for an entry-level frontend or full-stack role.
+
+Education
+BS Software Engineering, Demo Institute of Technology, 2020 - 2024
+
+Skills
+HTML, CSS, JavaScript, React, Node.js, Express.js, MongoDB, Git, GitHub, REST APIs, Bootstrap, Responsive Design
+
+Experience
+Web Development Intern, Demo Studio, Jun 2023 - Sep 2023
+- Developed responsive landing pages with React and CSS used by 3 clients.
+- Integrated REST APIs and fixed 25+ UI bugs.
+
+Projects
+E-commerce Store (MERN)
+- Built a full-stack store with React, Node.js, Express and MongoDB including login and cart.
+
+Weather App
+- Created a weather app using JavaScript and a public REST API.
+
+Achievements
+Won 2nd place in a university hackathon.
